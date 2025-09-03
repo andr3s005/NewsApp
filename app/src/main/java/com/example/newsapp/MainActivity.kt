@@ -44,7 +44,7 @@ class MainActivity : ComponentActivity() {
         setContent {
             NewsAppTheme {
                 Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-
+                    PantallaNoticias()
                 }
             }
         }
@@ -115,16 +115,16 @@ fun PantallaNoticias() {
 
             Spacer(modifier = Modifier.height(8.dp))
 
-            LazyVerticalGrid(
+            NewList()
+
+            /*LazyVerticalGrid(
                 columns = GridCells.Fixed(2),
                 verticalArrangement = Arrangement.spacedBy(12.dp),
                 horizontalArrangement = Arrangement.spacedBy(12.dp),
                 modifier = Modifier.fillMaxHeight()
             ) {
-                items(6) { // Ejemplo de 6 tarjetas
-                    CardNoticiaVacia()
-                }
-            }
+                NewList()
+            }*/
         }
     }
 }
